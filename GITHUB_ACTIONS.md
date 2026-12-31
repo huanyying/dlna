@@ -3,7 +3,7 @@
 聊天中暴露的 token 不使用。请先在本机撤销该 token，然后安全登录 GitHub CLI 或 Git Credential Manager。
 
 ```powershell
-cd "C:\Users\Administrator\Documents\deepseek-harness\dlna program"
+cd "C:\Users\Administrator\Documents\ChatGPT\dlna"
 git init
 git branch -M main
 git remote add origin https://github.com/huanyying/dlna.git
